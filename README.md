@@ -19,6 +19,7 @@ A tool dock that grows out of the edge of the screen: timer, volume, media contr
 - A dock on the left or right edge that turns into a timer, volume slider or player
 - Choose which tools it holds, and their order
 - Calculator, notes, clipboard, calendar, app shortcuts and coin flip
+- A day timeline along the lower edge for marking the hours
 - Settings export and import; data stays on the device
 
 Built with Flutter and Kotlin.
