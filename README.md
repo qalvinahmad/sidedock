@@ -14,6 +14,8 @@ A tool dock that grows out of the edge of the screen: timer, volume, media contr
 | ![Volume](assets/previews/preview-3.png) | ![Player](assets/previews/preview-4.png) |
 | ![Tool Dock](assets/previews/preview-5.png) | ![Panels](assets/previews/preview-6.png) |
 
+**[Live demo](https://sidedock-app.vercel.app)**
+
 ## Features
 
 - A dock on the left or right edge that turns into a timer, volume slider or player
