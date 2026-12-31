@@ -28,6 +28,15 @@ Built with Flutter and Kotlin.
 
 The screenshots show the web preview of the in-app dock. The Android system-wide overlay is still a simple handle that opens the app, and the latest Android changes have not been tested on a device.
 
+## Tech stack
+
+Flutter · Dart · Kotlin
+
+## Documentation
+
+- [Documentation](docs/README.md): features, platforms and how to try it
+- [Changelog](CHANGELOG.md): what changed and when
+
 ## Source
 
 The code is in a private repository.
